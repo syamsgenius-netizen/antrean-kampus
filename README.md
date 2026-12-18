@@ -10,7 +10,7 @@ Aplikasi web sederhana untuk mengelola antrean layanan kampus. Pada tahap ini, p
 | :--- | :--- | :--- | :--- |
 | Syamsudinnor | 240131118 | @syamsgenius-netizen | Ketua Tim |
 | Anggota 2 | - | @aidhajasmine01-sys | Anggota |
-| Anggota 3 | - | @dedevilistia | Anggota |
+| Anggota 3 |240131019| @dedevilistia | Anggota |
 
 ## Cara Menjalankan
 Belum tersedia (akan diisi pada pertemuan selanjutnya).
